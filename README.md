@@ -1,7 +1,7 @@
 # Proyecto-Introduccion-a-la-Programacion 
 
 <p align="center">
-  <img src="Logo ASCII Minsap.PNG" width="100%">
+  <img src="docs/capturas/logo-consola.png" alt="Pantalla de inicio con el logo del MINSAP en arte ASCII" width="100%">
 </p>
 
 ### Proyecto Final - Sistema de Gestión Estadística Provincial
@@ -61,7 +61,11 @@ El proyecto fue dividido en dos capas principales:
 
 ## 🖥 Funcionamiento del Programa
 
-El sistema opera mediante un menú interactivo por consola:
+El sistema opera mediante un menú interactivo por consola. Esta captura es una ejecución real: datos cargados con la entrada por función y reporte del listado provincial.
+
+<p align="center">
+  <img src="docs/capturas/reporte-provincial.png" alt="Reporte con el listado provincial de nacidos y fallecidos" width="100%">
+</p>
 
 ```
 **Opciones**
@@ -114,3 +118,11 @@ Existen **dos versiones del programa**:
    * Sin pixel art.
    * Compatible con cualquier consola básica.
    * Ideal para entornos donde no se permiten colores.
+
+---
+
+## 🚀 Ejecución
+
+* **Windows:** ejecuta directamente `Proyecto Final/Ejecutable/Tarea_Final.exe` (versión con ASCII Art) o `Proyecto Final (Sin dibujo ASCII)/Ejecutable/Tarea_Final.exe`.
+* **Desde el código:** abre `Tarea_Final/Tarea_Final.pro` en **Qt Creator** y compila.
+* Para probar los reportes sin teclear los datos de las 16 provincias, elige **1. Entrada de datos → 2. Entrada por función**.
